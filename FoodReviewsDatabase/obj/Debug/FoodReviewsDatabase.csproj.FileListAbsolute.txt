@@ -1,0 +1,24 @@
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.exe.config
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.exe
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.pdb
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.AssemblyReference.cache
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.Form1.resources
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.Properties.Resources.resources
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.GenerateResource.cache
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.CoreCompileInputs.cache
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.exe
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.pdb
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.mdf
+\\esher.ac.uk\home\students\2023\232468\Visual Studio 2022\_My Projects\WinForm Projects\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase_log.ldf
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.mdf
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase_log.ldf
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.exe.config
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.exe
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\bin\Debug\FoodReviewsDatabase.pdb
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.AssemblyReference.cache
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.Form1.resources
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.Properties.Resources.resources
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.GenerateResource.cache
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.csproj.CoreCompileInputs.cache
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.exe
+C:\Users\henri\source\repos\FoodReviewsDatabase\FoodReviewsDatabase\obj\Debug\FoodReviewsDatabase.pdb
