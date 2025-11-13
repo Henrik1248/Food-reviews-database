@@ -32,7 +32,7 @@ Need to use keyboard when typing in a review
 ## Credits
 
 Code and UI made by me
-Restaurant Names generated using Microsoft Copilot, prompt: "ok create some SQL to create 3 new restaurants with the format, RestaurantID RestaurantName RestaurantRating"    (the restaurant ID was removed by me as it auto increments and i changed all the ratings to be 0)
+Restaurant Names generated using Microsoft Copilot (2025), prompt: "ok create some SQL to create 3 new restaurants with the format, RestaurantID RestaurantName RestaurantRating"    (the restaurant ID was removed by me as it auto increments and i changed all the ratings to be 0)
 The rest of the data in the database was made by me (fictional data)
 
 
